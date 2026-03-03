@@ -1,0 +1,15 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Tax Calculation Test Suite" verbose="1">
+    <test name="Tax Calculation Tests">
+        <classes>
+            <class name="dtm.tests.TC_CART_010_KiemTraTongTien">
+                <methods>
+                    <include name="testCalculateTotalWithOneProduct"/>
+                    <include name="testCalculateTotalWithThreeProducts"/>
+                    <include name="testTotalEqualsItemPlusTax"/>
+                    <include name="testTaxIsEightPercentOfItemTotal"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

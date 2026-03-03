@@ -1,0 +1,494 @@
+2026-03-04 00:47:44 - === Test Suite Started: All Tests ===
+2026-03-04 00:47:44 - Start Time: 2026-03-04 00:47:44
+2026-03-04 00:47:46 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:47:46 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:47:48 - >>> Test Started: testAddItemToCart
+2026-03-04 00:47:48 -     Class: dtm.tests.TC_GioHangTest
+2026-03-04 00:47:48 - >>> Test Started: testAddMultipleItemsToCart
+2026-03-04 00:47:48 -     Class: dtm.tests.TC_GioHangTest
+2026-03-04 00:47:48 - ✓ Test PASSED: testAddItemToCart
+2026-03-04 00:47:48 -   Duration: 347ms
+2026-03-04 00:47:48 - ✓ Test PASSED: testAddMultipleItemsToCart
+2026-03-04 00:47:48 -   Duration: 589ms
+2026-03-04 00:47:49 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:47:49 -   Duration: 2910ms
+2026-03-04 00:47:51 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:47:51 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:47:52 - >>> Test Started: testRemoveItemFromCart
+2026-03-04 00:47:52 -     Class: dtm.tests.TC_GioHangTest
+2026-03-04 00:47:52 - >>> Test Started: testViewCart
+2026-03-04 00:47:52 -     Class: dtm.tests.TC_GioHangTest
+2026-03-04 00:47:53 - ✗ Test FAILED: testRemoveItemFromCart
+2026-03-04 00:47:53 -   Duration: 1279ms
+2026-03-04 00:47:53 -   Error: Cart item count should decrease by 1 expected [1] but found [2]
+2026-03-04 00:47:53 -   Screenshot được lưu tại: screenshots/testRemoveItemFromCart_*.png
+2026-03-04 00:47:53 - ✓ Test PASSED: testViewCart
+2026-03-04 00:47:53 -   Duration: 700ms
+2026-03-04 00:47:54 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:47:54 -   Duration: 3163ms
+2026-03-04 00:47:55 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:47:55 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:47:56 - >>> Test Started: testAllProductsDisplayed
+2026-03-04 00:47:56 -     Class: dtm.tests.TC_TimKiemTest
+2026-03-04 00:47:56 - ✓ Test PASSED: testAllProductsDisplayed
+2026-03-04 00:47:56 -   Duration: 48ms
+2026-03-04 00:47:56 - >>> Test Started: testInventoryPageLoads
+2026-03-04 00:47:56 -     Class: dtm.tests.TC_TimKiemTest
+2026-03-04 00:47:56 - ✓ Test PASSED: testInventoryPageLoads
+2026-03-04 00:47:56 -   Duration: 86ms
+2026-03-04 00:47:59 - >>> Test Started: testProductSearchFunctionality
+2026-03-04 00:47:59 -     Class: dtm.tests.TC_TimKiemTest
+2026-03-04 00:47:59 - ✓ Test PASSED: testProductSearchFunctionality
+2026-03-04 00:47:59 -   Duration: 118ms
+2026-03-04 00:48:00 - >>> Test Started: testCheckoutCancel
+2026-03-04 00:48:00 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:00 - ✓ Test PASSED: testCheckoutCancel
+2026-03-04 00:48:00 -   Duration: 77ms
+2026-03-04 00:48:03 - >>> Test Started: testCheckoutWithInvalidData
+2026-03-04 00:48:03 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:03 - >>> Test Started: testCheckoutWithValidData
+2026-03-04 00:48:03 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:03 - ✓ Test PASSED: testCheckoutWithValidData
+2026-03-04 00:48:03 -   Duration: 268ms
+2026-03-04 00:48:04 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:04 -   Duration: 8684ms
+2026-03-04 00:48:05 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:05 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:06 - >>> Test Started: testCheckoutWithValidData
+2026-03-04 00:48:06 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:07 - ✗ Test FAILED: testCheckoutWithValidData
+2026-03-04 00:48:07 -   Duration: 510ms
+2026-03-04 00:48:07 -   Error: Checkout should complete successfully expected [true] but found [false]
+2026-03-04 00:48:07 -   Screenshot được lưu tại: screenshots/testCheckoutWithValidData_*.png
+2026-03-04 00:48:08 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:08 -   Duration: 2705ms
+2026-03-04 00:48:09 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:09 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:10 - >>> Test Started: testCheckoutWithValidData
+2026-03-04 00:48:10 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:10 - ✓ Test PASSED: testCheckoutWithValidData
+2026-03-04 00:48:10 -   Duration: 460ms
+2026-03-04 00:48:12 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:12 -   Duration: 2714ms
+2026-03-04 00:48:12 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:12 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:13 - ✗ Test FAILED: testCheckoutWithInvalidData
+2026-03-04 00:48:13 -   Duration: 10554ms
+2026-03-04 00:48:13 -   Error: Error message should be displayed for missing required fields expected [true] but found [false]
+2026-03-04 00:48:13 -   Screenshot được lưu tại: screenshots/testCheckoutWithInvalidData_*.png
+2026-03-04 00:48:13 - >>> Test Started: testCompleteCheckoutFlow
+2026-03-04 00:48:13 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:14 - ✓ Test PASSED: testCompleteCheckoutFlow
+2026-03-04 00:48:14 -   Duration: 632ms
+2026-03-04 00:48:16 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:16 -   Duration: 3266ms
+2026-03-04 00:48:16 - >>> Test Started: testCheckoutWithInvalidData
+2026-03-04 00:48:16 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:16 - ✓ Test PASSED: testCheckoutWithInvalidData
+2026-03-04 00:48:16 -   Duration: 240ms
+2026-03-04 00:48:17 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:17 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:19 - >>> Test Started: testCheckoutWithInvalidData
+2026-03-04 00:48:19 -     Class: dtm.tests.TC_CheckoutTest
+2026-03-04 00:48:19 - ✓ Test PASSED: testCheckoutWithInvalidData
+2026-03-04 00:48:19 -   Duration: 170ms
+2026-03-04 00:48:20 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:20 -   Duration: 2858ms
+2026-03-04 00:48:20 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:20 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:23 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:23 -   Duration: 2357ms
+2026-03-04 00:48:24 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:24 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:26 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:26 -   Duration: 2550ms
+2026-03-04 00:48:27 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:27 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:30 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:30 -   Duration: 2376ms
+2026-03-04 00:48:30 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:30 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:33 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:33 -   Duration: 2337ms
+2026-03-04 00:48:34 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:34 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:36 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:36 -   Duration: 2370ms
+2026-03-04 00:48:37 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:37 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:39 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:39 -   Duration: 2378ms
+2026-03-04 00:48:40 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:40 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:42 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:42 -   Duration: 2373ms
+2026-03-04 00:48:43 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:43 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:46 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:46 -   Duration: 2330ms
+2026-03-04 00:48:46 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:46 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:49 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:49 -   Duration: 2424ms
+2026-03-04 00:48:50 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:50 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:52 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:52 -   Duration: 2500ms
+2026-03-04 00:48:53 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:53 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:56 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:56 -   Duration: 2407ms
+2026-03-04 00:48:56 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:48:56 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:48:59 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:48:59 -   Duration: 2609ms
+2026-03-04 00:49:00 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:49:00 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:49:02 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:49:02 -   Duration: 2475ms
+2026-03-04 00:49:03 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:49:03 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:49:06 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:49:06 -   Duration: 2253ms
+2026-03-04 00:49:06 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:49:06 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:49:09 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:49:09 -   Duration: 2273ms
+2026-03-04 00:49:10 - >>> Test Started: kiemThuDangNhap
+2026-03-04 00:49:10 -     Class: dtm.tests.TC_DangNhapTest
+2026-03-04 00:49:12 - ✓ Test PASSED: kiemThuDangNhap
+2026-03-04 00:49:12 -   Duration: 2258ms
+2026-03-04 00:49:12 - === Test Suite Finished: All Tests ===
+2026-03-04 00:49:12 - End Time: 2026-03-04 00:49:12
+2026-03-04 00:49:12 - Total Tests: 38
+2026-03-04 00:49:12 - Passed: 35
+2026-03-04 00:49:12 - Failed: 3
+2026-03-04 00:49:12 - Skipped: 0
+2026-03-04 00:49:12 - ============================================
+
+2026-03-04 01:13:47 - === Test Suite Started: Test Suite Bài 2.3 - End-to-End (23 Test Cases) ===
+2026-03-04 01:13:47 - Start Time: 2026-03-04 01:13:47
+2026-03-04 01:13:50 - >>> Test Started: tc01_themMotSanPhamVaoGio
+2026-03-04 01:13:50 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:13:50 - ✓ Test PASSED: tc01_themMotSanPhamVaoGio
+2026-03-04 01:13:50 -   Duration: 397ms
+2026-03-04 01:13:52 - >>> Test Started: tc02_themNhieuSanPhamVaoGio
+2026-03-04 01:13:52 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:13:53 - ✓ Test PASSED: tc02_themNhieuSanPhamVaoGio
+2026-03-04 01:13:53 -   Duration: 594ms
+2026-03-04 01:13:55 - >>> Test Started: tc03_themTatCa6SanPhamVaoGio
+2026-03-04 01:13:55 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:13:55 - ✗ Test FAILED: tc03_themTatCa6SanPhamVaoGio
+2026-03-04 01:13:55 -   Duration: 668ms
+2026-03-04 01:13:55 -   Error: Badge giỏ hàng phải hiển thị số 6 expected [6] but found [3]
+2026-03-04 01:13:55 -   Screenshot được lưu tại: screenshots/tc03_themTatCa6SanPhamVaoGio_*.png
+2026-03-04 01:13:58 - >>> Test Started: tc04_kiemTraDanhSachSanPhamTrongGio
+2026-03-04 01:13:58 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:13:58 - ✓ Test PASSED: tc04_kiemTraDanhSachSanPhamTrongGio
+2026-03-04 01:13:58 -   Duration: 545ms
+2026-03-04 01:14:00 - >>> Test Started: tc05_nutAddChuyenThanhRemove
+2026-03-04 01:14:00 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:01 - ✓ Test PASSED: tc05_nutAddChuyenThanhRemove
+2026-03-04 01:14:01 -   Duration: 357ms
+2026-03-04 01:14:03 - >>> Test Started: tc06_badgeKhongHienThiKhiGioTrong
+2026-03-04 01:14:03 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:13 - ✗ Test FAILED: tc06_badgeKhongHienThiKhiGioTrong
+2026-03-04 01:14:13 -   Duration: 10379ms
+2026-03-04 01:14:13 -   Error: Badge không được hiển thị khi giỏ hàng trống expected [true] but found [false]
+2026-03-04 01:14:13 -   Screenshot được lưu tại: screenshots/tc06_badgeKhongHienThiKhiGioTrong_*.png
+2026-03-04 01:14:16 - >>> Test Started: tc07_xoaMotSanPhamKhoiGio
+2026-03-04 01:14:16 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:16 - ✓ Test PASSED: tc07_xoaMotSanPhamKhoiGio
+2026-03-04 01:14:16 -   Duration: 721ms
+2026-03-04 01:14:19 - >>> Test Started: tc08_xoaTatCaSanPham
+2026-03-04 01:14:19 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:39 - ✓ Test PASSED: tc08_xoaTatCaSanPham
+2026-03-04 01:14:39 -   Duration: 20835ms
+2026-03-04 01:14:41 - >>> Test Started: tc09_khongTheCheckoutKhiGioTrong
+2026-03-04 01:14:41 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:42 - ✓ Test PASSED: tc09_khongTheCheckoutKhiGioTrong
+2026-03-04 01:14:42 -   Duration: 451ms
+2026-03-04 01:14:44 - >>> Test Started: tc10_sortSanPhamAZ
+2026-03-04 01:14:44 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:44 - ✓ Test PASSED: tc10_sortSanPhamAZ
+2026-03-04 01:14:44 -   Duration: 406ms
+2026-03-04 01:14:46 - >>> Test Started: tc11_sortSanPhamZA
+2026-03-04 01:14:46 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:47 - ✓ Test PASSED: tc11_sortSanPhamZA
+2026-03-04 01:14:47 -   Duration: 438ms
+2026-03-04 01:14:49 - >>> Test Started: tc12_sortSanPhamGiaTangDan
+2026-03-04 01:14:49 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:49 - ✓ Test PASSED: tc12_sortSanPhamGiaTangDan
+2026-03-04 01:14:49 -   Duration: 457ms
+2026-03-04 01:14:51 - >>> Test Started: tc13_sortSanPhamGiaGiamDan
+2026-03-04 01:14:51 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:52 - ✓ Test PASSED: tc13_sortSanPhamGiaGiamDan
+2026-03-04 01:14:52 -   Duration: 433ms
+2026-03-04 01:14:53 - >>> Test Started: tc14_checkoutVoiFirstNameTrong
+2026-03-04 01:14:53 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:54 - ✓ Test PASSED: tc14_checkoutVoiFirstNameTrong
+2026-03-04 01:14:54 -   Duration: 650ms
+2026-03-04 01:14:56 - >>> Test Started: tc15_checkoutVoiLastNameTrong
+2026-03-04 01:14:56 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:57 - ✓ Test PASSED: tc15_checkoutVoiLastNameTrong
+2026-03-04 01:14:57 -   Duration: 678ms
+2026-03-04 01:14:59 - >>> Test Started: tc16_checkoutVoiZipCodeTrong
+2026-03-04 01:14:59 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:14:59 - ✓ Test PASSED: tc16_checkoutVoiZipCodeTrong
+2026-03-04 01:14:59 -   Duration: 764ms
+2026-03-04 01:15:01 - >>> Test Started: tc17_checkoutVoiThongTinDayDu
+2026-03-04 01:15:01 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:15:02 - ✓ Test PASSED: tc17_checkoutVoiThongTinDayDu
+2026-03-04 01:15:02 -   Duration: 828ms
+2026-03-04 01:15:04 - >>> Test Started: tc18_kiemTraTinhToanTax
+2026-03-04 01:15:04 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:15:05 - ✓ Test PASSED: tc18_kiemTraTinhToanTax
+2026-03-04 01:15:05 -   Duration: 686ms
+2026-03-04 01:15:07 - >>> Test Started: tc19_nhanCancelOStep1
+2026-03-04 01:15:07 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:15:07 - ✓ Test PASSED: tc19_nhanCancelOStep1
+2026-03-04 01:15:07 -   Duration: 540ms
+2026-03-04 01:15:09 - >>> Test Started: tc20_nhanCancelOStep2
+2026-03-04 01:15:09 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:15:10 - ✓ Test PASSED: tc20_nhanCancelOStep2
+2026-03-04 01:15:10 -   Duration: 722ms
+2026-03-04 01:15:12 - >>> Test Started: tc21_gioHangResetSauKhiHoanThanh
+2026-03-04 01:15:12 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:15:23 - ✓ Test PASSED: tc21_gioHangResetSauKhiHoanThanh
+2026-03-04 01:15:23 -   Duration: 10846ms
+2026-03-04 01:15:25 - >>> Test Started: tc22_dungProblemUser
+2026-03-04 01:15:25 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:15:25 - ✓ Test PASSED: tc22_dungProblemUser
+2026-03-04 01:15:25 -   Duration: 404ms
+2026-03-04 01:15:27 - >>> Test Started: tc23_checkoutVoiProblemUser
+2026-03-04 01:15:27 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:15:28 - ✓ Test PASSED: tc23_checkoutVoiProblemUser
+2026-03-04 01:15:28 -   Duration: 739ms
+2026-03-04 01:15:28 - === Test Suite Finished: Test Suite Bài 2.3 - End-to-End (23 Test Cases) ===
+2026-03-04 01:15:28 - End Time: 2026-03-04 01:15:28
+2026-03-04 01:15:28 - Total Tests: 23
+2026-03-04 01:15:28 - Passed: 21
+2026-03-04 01:15:28 - Failed: 2
+2026-03-04 01:15:28 - Skipped: 0
+2026-03-04 01:15:28 - ============================================
+
+2026-03-04 01:27:17 - === Test Suite Started: Test Suite Bài 2.3 - End-to-End (23 Test Cases) ===
+2026-03-04 01:27:17 - Start Time: 2026-03-04 01:27:17
+2026-03-04 01:27:20 - >>> Test Started: tc01_themMotSanPhamVaoGio
+2026-03-04 01:27:20 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:27:20 - ✓ Test PASSED: tc01_themMotSanPhamVaoGio
+2026-03-04 01:27:20 -   Duration: 409ms
+2026-03-04 01:27:22 - >>> Test Started: tc02_themNhieuSanPhamVaoGio
+2026-03-04 01:27:22 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:27:23 - ✓ Test PASSED: tc02_themNhieuSanPhamVaoGio
+2026-03-04 01:27:23 -   Duration: 597ms
+2026-03-04 01:27:25 - >>> Test Started: tc03_themTatCa6SanPhamVaoGio
+2026-03-04 01:27:25 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:27:26 - ✗ Test FAILED: tc03_themTatCa6SanPhamVaoGio
+2026-03-04 01:27:26 -   Duration: 585ms
+2026-03-04 01:27:26 -   Error: Badge giỏ hàng phải hiển thị số 6 expected [6] but found [3]
+2026-03-04 01:27:26 -   Screenshot được lưu tại: screenshots/tc03_themTatCa6SanPhamVaoGio_*.png
+2026-03-04 01:27:28 - >>> Test Started: tc04_kiemTraDanhSachSanPhamTrongGio
+2026-03-04 01:27:28 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:27:29 - ✓ Test PASSED: tc04_kiemTraDanhSachSanPhamTrongGio
+2026-03-04 01:27:29 -   Duration: 535ms
+2026-03-04 01:27:31 - >>> Test Started: tc05_nutAddChuyenThanhRemove
+2026-03-04 01:27:31 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:27:31 - ✓ Test PASSED: tc05_nutAddChuyenThanhRemove
+2026-03-04 01:27:31 -   Duration: 359ms
+2026-03-04 01:27:33 - >>> Test Started: tc06_badgeKhongHienThiKhiGioTrong
+2026-03-04 01:27:33 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:27:43 - ✗ Test FAILED: tc06_badgeKhongHienThiKhiGioTrong
+2026-03-04 01:27:43 -   Duration: 10343ms
+2026-03-04 01:27:43 -   Error: Badge không được hiển thị khi giỏ hàng trống expected [true] but found [false]
+2026-03-04 01:27:43 -   Screenshot được lưu tại: screenshots/tc06_badgeKhongHienThiKhiGioTrong_*.png
+2026-03-04 01:27:46 - >>> Test Started: tc07_xoaMotSanPhamKhoiGio
+2026-03-04 01:27:46 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:27:46 - ✓ Test PASSED: tc07_xoaMotSanPhamKhoiGio
+2026-03-04 01:27:46 -   Duration: 656ms
+2026-03-04 01:27:48 - >>> Test Started: tc08_xoaTatCaSanPham
+2026-03-04 01:27:48 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:09 - ✓ Test PASSED: tc08_xoaTatCaSanPham
+2026-03-04 01:28:09 -   Duration: 20877ms
+2026-03-04 01:28:11 - >>> Test Started: tc09_khongTheCheckoutKhiGioTrong
+2026-03-04 01:28:11 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:12 - ✓ Test PASSED: tc09_khongTheCheckoutKhiGioTrong
+2026-03-04 01:28:12 -   Duration: 393ms
+2026-03-04 01:28:14 - >>> Test Started: tc10_sortSanPhamAZ
+2026-03-04 01:28:14 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:15 - ✓ Test PASSED: tc10_sortSanPhamAZ
+2026-03-04 01:28:15 -   Duration: 383ms
+2026-03-04 01:28:17 - >>> Test Started: tc11_sortSanPhamZA
+2026-03-04 01:28:17 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:17 - ✓ Test PASSED: tc11_sortSanPhamZA
+2026-03-04 01:28:17 -   Duration: 493ms
+2026-03-04 01:28:19 - >>> Test Started: tc12_sortSanPhamGiaTangDan
+2026-03-04 01:28:19 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:20 - ✓ Test PASSED: tc12_sortSanPhamGiaTangDan
+2026-03-04 01:28:20 -   Duration: 523ms
+2026-03-04 01:28:22 - >>> Test Started: tc13_sortSanPhamGiaGiamDan
+2026-03-04 01:28:22 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:22 - ✓ Test PASSED: tc13_sortSanPhamGiaGiamDan
+2026-03-04 01:28:22 -   Duration: 443ms
+2026-03-04 01:28:24 - >>> Test Started: tc14_checkoutVoiFirstNameTrong
+2026-03-04 01:28:24 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:25 - ✓ Test PASSED: tc14_checkoutVoiFirstNameTrong
+2026-03-04 01:28:25 -   Duration: 664ms
+2026-03-04 01:28:27 - >>> Test Started: tc15_checkoutVoiLastNameTrong
+2026-03-04 01:28:27 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:28 - ✓ Test PASSED: tc15_checkoutVoiLastNameTrong
+2026-03-04 01:28:28 -   Duration: 792ms
+2026-03-04 01:28:30 - >>> Test Started: tc16_checkoutVoiZipCodeTrong
+2026-03-04 01:28:30 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:30 - ✓ Test PASSED: tc16_checkoutVoiZipCodeTrong
+2026-03-04 01:28:30 -   Duration: 700ms
+2026-03-04 01:28:33 - >>> Test Started: tc17_checkoutVoiThongTinDayDu
+2026-03-04 01:28:33 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:33 - ✓ Test PASSED: tc17_checkoutVoiThongTinDayDu
+2026-03-04 01:28:33 -   Duration: 771ms
+2026-03-04 01:28:35 - >>> Test Started: tc18_kiemTraTinhToanTax
+2026-03-04 01:28:35 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:36 - ✓ Test PASSED: tc18_kiemTraTinhToanTax
+2026-03-04 01:28:36 -   Duration: 782ms
+2026-03-04 01:28:38 - >>> Test Started: tc19_nhanCancelOStep1
+2026-03-04 01:28:38 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:39 - ✓ Test PASSED: tc19_nhanCancelOStep1
+2026-03-04 01:28:39 -   Duration: 538ms
+2026-03-04 01:28:41 - >>> Test Started: tc20_nhanCancelOStep2
+2026-03-04 01:28:41 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:41 - ✓ Test PASSED: tc20_nhanCancelOStep2
+2026-03-04 01:28:41 -   Duration: 746ms
+2026-03-04 01:28:43 - >>> Test Started: tc21_gioHangResetSauKhiHoanThanh
+2026-03-04 01:28:43 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:54 - ✓ Test PASSED: tc21_gioHangResetSauKhiHoanThanh
+2026-03-04 01:28:54 -   Duration: 10831ms
+2026-03-04 01:28:56 - >>> Test Started: tc22_dungProblemUser
+2026-03-04 01:28:56 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:57 - ✓ Test PASSED: tc22_dungProblemUser
+2026-03-04 01:28:57 -   Duration: 359ms
+2026-03-04 01:28:59 - >>> Test Started: tc23_checkoutVoiProblemUser
+2026-03-04 01:28:59 -     Class: dtm.tests.TC_Bai23_EndToEnd_Test
+2026-03-04 01:28:59 - ✓ Test PASSED: tc23_checkoutVoiProblemUser
+2026-03-04 01:28:59 -   Duration: 679ms
+2026-03-04 01:29:00 - >>> Test Started: testCalculateTotalWithOneProduct
+2026-03-04 01:29:00 -     Class: dtm.tests.TC_CART_010_KiemTraTongTien
+2026-03-04 01:29:02 - ✓ Test PASSED: testCalculateTotalWithOneProduct
+2026-03-04 01:29:02 -   Duration: 1909ms
+2026-03-04 01:29:03 - >>> Test Started: testCalculateTotalWithThreeProducts
+2026-03-04 01:29:03 -     Class: dtm.tests.TC_CART_010_KiemTraTongTien
+2026-03-04 01:29:05 - ✓ Test PASSED: testCalculateTotalWithThreeProducts
+2026-03-04 01:29:05 -   Duration: 1847ms
+2026-03-04 01:29:06 - >>> Test Started: testTotalEqualsItemPlusTax
+2026-03-04 01:29:06 -     Class: dtm.tests.TC_CART_010_KiemTraTongTien
+2026-03-04 01:29:08 - ✓ Test PASSED: testTotalEqualsItemPlusTax
+2026-03-04 01:29:08 -   Duration: 1987ms
+2026-03-04 01:29:08 - >>> Test Started: testTaxIsEightPercentOfItemTotal
+2026-03-04 01:29:08 -     Class: dtm.tests.TC_CART_010_KiemTraTongTien
+2026-03-04 01:29:10 - ✓ Test PASSED: testTaxIsEightPercentOfItemTotal
+2026-03-04 01:29:10 -   Duration: 1911ms
+2026-03-04 01:29:10 - === Test Suite Finished: Test Suite Bài 2.3 - End-to-End (23 Test Cases) ===
+2026-03-04 01:29:10 - End Time: 2026-03-04 01:29:10
+2026-03-04 01:29:10 - Total Tests: 27
+2026-03-04 01:29:10 - Passed: 25
+2026-03-04 01:29:10 - Failed: 2
+2026-03-04 01:29:10 - Skipped: 0
+2026-03-04 01:29:10 - ============================================
+
+2026-03-04 01:34:27 - === Test Suite Started: Registration Form - 8 Automated Tests ===
+2026-03-04 01:34:27 - Start Time: 2026-03-04 01:34:27
+2026-03-04 01:34:34 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:34:34 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:34:44 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:34:44 -   Duration: 10089ms
+2026-03-04 01:34:44 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54270}, goog:processID: 30440, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54270/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 6dd4cb3a01ad2b5e1196d235429d9775
+2026-03-04 01:34:44 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:34:46 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:34:46 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:34:56 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:34:56 -   Duration: 10063ms
+2026-03-04 01:34:56 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:50299}, goog:processID: 20080, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:50299/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: ec38e5e3af2e25d45d8b01177987799c
+2026-03-04 01:34:56 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:34:59 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:34:59 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:35:09 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:35:09 -   Duration: 10047ms
+2026-03-04 01:35:09 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59530}, goog:processID: 6136, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59530/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: af9b73c162e1ec59a1a5f0d923e6b18e
+2026-03-04 01:35:09 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:35:11 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:35:11 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:35:21 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:35:21 -   Duration: 10030ms
+2026-03-04 01:35:21 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:52169}, goog:processID: 30048, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:52169/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 3665948598f91591822258760a473fb6
+2026-03-04 01:35:21 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:35:23 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:35:23 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:35:33 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:35:33 -   Duration: 10042ms
+2026-03-04 01:35:33 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:60420}, goog:processID: 26332, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:60420/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 4a83ecbebbc8d776b603e9a1ca8225af
+2026-03-04 01:35:33 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:35:35 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:35:35 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:35:45 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:35:45 -   Duration: 10021ms
+2026-03-04 01:35:45 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:59713}, goog:processID: 9300, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:59713/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: e1a4c00ba4a3975a7a8c87092b709ac2
+2026-03-04 01:35:45 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:35:48 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:35:48 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:35:58 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:35:58 -   Duration: 10044ms
+2026-03-04 01:35:58 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:53754}, goog:processID: 13752, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:53754/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 5f78f8d5c22bde2710402ab9c7628ad8
+2026-03-04 01:35:58 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:36:00 - >>> Test Started: testAutomatedRegistration
+2026-03-04 01:36:00 -     Class: dtm.tests.TC_Bai31_RegistrationTest
+2026-03-04 01:36:10 - ✗ Test FAILED: testAutomatedRegistration
+2026-03-04 01:36:10 -   Duration: 10053ms
+2026-03-04 01:36:10 -   Error: Expected condition failed: waiting for visibility of element located by By.id: email_create (tried for 10 second(s) with 500 milliseconds interval)
+Build info: version: '4.15.0', revision: '1d14b5521b'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '23.0.1'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 145.0.7632.117, chrome: {chromedriverVersion: 145.0.7632.117 (de4e5d6e13b..., userDataDir: C:\Users\truon\AppData\Loca...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:58986}, goog:processID: 12648, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:58986/devtoo..., se:cdpVersion: 145.0.7632.117, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 09c1b4620776d9d16fbe3107186f1f0a
+2026-03-04 01:36:10 -   Screenshot được lưu tại: screenshots/testAutomatedRegistration_*.png
+2026-03-04 01:36:10 - === Test Suite Finished: Registration Form - 8 Automated Tests ===
+2026-03-04 01:36:10 - End Time: 2026-03-04 01:36:10
+2026-03-04 01:36:10 - Total Tests: 8
+2026-03-04 01:36:10 - Passed: 0
+2026-03-04 01:36:10 - Failed: 8
+2026-03-04 01:36:10 - Skipped: 0
+2026-03-04 01:36:10 - ============================================
+

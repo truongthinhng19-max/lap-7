@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Bài 2.3 - Kiểm Thử Giỏ Hàng và Checkout End-to-End" parallel="false" thread-count="1">
+    <listeners>
+        <listener class-name="org.testng.reporters.EmailableReporter2"/>
+        <listener class-name="org.testng.reporters.JUnitReportReporter"/>
+        <listener class-name="dtm.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Test Suite Bài 2.3 - End-to-End (23 Test Cases)">
+        <classes>
+            <class name="dtm.tests.TC_Bai23_EndToEnd_Test">
+                <methods>
+                    <!-- PHẦN 1: KIỂM THỬ THÊM SẢN PHẨM VÀO GIỎ HÀNG (6 TCs) -->
+                    <include name="tc01_themMotSanPhamVaoGio"/>
+                    <include name="tc02_themNhieuSanPhamVaoGio"/>
+                    <include name="tc03_themTatCa6SanPhamVaoGio"/>
+                    <include name="tc04_kiemTraDanhSachSanPhamTrongGio"/>
+                    <include name="tc05_nutAddChuyenThanhRemove"/>
+                    <include name="tc06_badgeKhongHienThiKhiGioTrong"/>
+
+                    <!-- PHẦN 2: KIỂM THỬ XÓA SẢN PHẨM KHỎI GIỎ HÀNG (3 TCs) -->
+                    <include name="tc07_xoaMotSanPhamKhoiGio"/>
+                    <include name="tc08_xoaTatCaSanPham"/>
+                    <include name="tc09_khongTheCheckoutKhiGioTrong"/>
+
+                    <!-- PHẦN 3: KIỂM THỬ SORT SẢN PHẨM (4 TCs) -->
+                    <include name="tc10_sortSanPhamAZ"/>
+                    <include name="tc11_sortSanPhamZA"/>
+                    <include name="tc12_sortSanPhamGiaTangDan"/>
+                    <include name="tc13_sortSanPhamGiaGiamDan"/>
+
+                    <!-- PHẦN 4: KIỂM THỬ CHECKOUT (7 TCs) -->
+                    <include name="tc14_checkoutVoiFirstNameTrong"/>
+                    <include name="tc15_checkoutVoiLastNameTrong"/>
+                    <include name="tc16_checkoutVoiZipCodeTrong"/>
+                    <include name="tc17_checkoutVoiThongTinDayDu"/>
+                    <include name="tc18_kiemTraTinhToanTax"/>
+                    <include name="tc19_nhanCancelOStep1"/>
+                    <include name="tc20_nhanCancelOStep2"/>
+                    <include name="tc21_gioHangResetSauKhiHoanThanh"/>
+
+                    <!-- PHẦN 5: KIỂM THỬ VỚI PROBLEM_USER (2 TCs) -->
+                    <include name="tc22_dungProblemUser"/>
+                    <include name="tc23_checkoutVoiProblemUser"/>
+                </methods>
+            </class>
+
+            <!-- PHẦN 2.3.C: KIỂM TRA TÍNH TOÁN TỔNG TIỀN (4 TCs) -->
+            <class name="dtm.tests.TC_CART_010_KiemTraTongTien">
+                <methods>
+                    <include name="testCalculateTotalWithOneProduct"/>
+                    <include name="testCalculateTotalWithThreeProducts"/>
+                    <include name="testTotalEqualsItemPlusTax"/>
+                    <include name="testTaxIsEightPercentOfItemTotal"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

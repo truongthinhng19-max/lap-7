@@ -1,0 +1,17 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Bài 3.1 - Registration Form Testing Suite" verbose="1">
+    <listeners>
+        <listener class-name="dtm.listeners.TestListener"/>
+    </listeners>
+
+    <test name="Registration Form - 8 Automated Tests">
+        <classes>
+            <class name="dtm.tests.TC_Bai31_RegistrationTest">
+                <methods>
+                    <!-- 8 Test Cases tự động hóa chính -->
+                    <include name="testAutomatedRegistration"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>

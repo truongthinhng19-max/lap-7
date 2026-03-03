@@ -1,0 +1,31 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Smoke Test Suite - CI/CD" verbose="1">
+
+    <!-- Listener để ghi log -->
+    <listeners>
+        <listener class-name="dtm.listeners.TestListener"/>
+    </listeners>
+
+    <!-- Tham số cho smoke testing -->
+    <parameter name="baseUrl" value="https://www.saucedemo.com"/>
+    <parameter name="browser" value="chrome"/>
+
+    <!-- CHỈ CHẠY GROUP 'SMOKE' - Kiểm tra nhanh sau deploy -->
+    <test name="Smoke Tests Only">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+
+        <classes>
+            <!-- Critical tests only - chạy nhanh để verify deploy success -->
+            <class name="dtm.tests.TC_DangNhapTest"/>
+            <class name="dtm.tests.TC_GioHangTest"/>
+            <class name="dtm.tests.TC_CheckoutTest"/>
+            <class name="dtm.tests.TC_Bai23_EndToEnd_Test"/>
+            <class name="dtm.tests.TC_CART_010_KiemTraTongTien"/>
+        </classes>
+    </test>
+
+</suite>

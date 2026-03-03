@@ -1,0 +1,75 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Lab7 Suite" parallel="classes" thread-count="2" verbose="1">
+
+    <!-- YÊU CẦU 4: Listener để ghi log -->
+    <listeners>
+        <listener class-name="dtm.listeners.TestListener"/>
+    </listeners>
+
+    <!-- YÊU CẦU 3: Truyền tham số baseUrl và browser -->
+    <parameter name="baseUrl" value="https://www.saucedemo.com"/>
+    <parameter name="browser" value="chrome"/>
+
+    <!-- TEST SUITE 1: Smoke Tests (Regression) -->
+    <test name="Smoke Tests - Critical Functionality">
+        <!-- YÊU CẦU 2: Include groups 'smoke' và 'regression' -->
+        <groups>
+            <run>
+                <include name="smoke"/>
+                <include name="regression"/>
+            </run>
+        </groups>
+
+        <classes>
+            <!-- Bài 2.3: End-to-End Tests -->
+            <class name="dtm.tests.TC_Bai23_EndToEnd_Test"/>
+
+            <!-- Bài 2.3.C: Tax Calculation -->
+            <class name="dtm.tests.TC_CART_010_KiemTraTongTien"/>
+
+            <!-- Bài 3.1: Registration Form Tests -->
+            <class name="dtm.tests.TC_Bai31_RegistrationTest"/>
+        </classes>
+    </test>
+
+    <!-- TEST SUITE 2: Login Tests -->
+    <test name="Login Functionality Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="dtm.tests.TC_DangNhapTest"/>
+        </classes>
+    </test>
+
+    <!-- TEST SUITE 3: Cart & Checkout Tests -->
+    <test name="E-Commerce Cart and Checkout Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="dtm.tests.TC_GioHangTest"/>
+            <class name="dtm.tests.TC_CheckoutTest"/>
+        </classes>
+    </test>
+
+    <!-- TEST SUITE 4: Search/Sorting Tests -->
+    <test name="Product Search and Sorting Tests">
+        <groups>
+            <run>
+                <include name="regression"/>
+            </run>
+        </groups>
+
+        <classes>
+            <class name="dtm.tests.TC_TimKiemTest"/>
+        </classes>
+    </test>
+
+</suite>

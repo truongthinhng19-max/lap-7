@@ -1,0 +1,29 @@
+# Ignore compiled files
+target/
+*.class
+
+# Ignore IDE files
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+*.swp
+*.swo
+*~
+
+# Ignore TestNG output
+test-output/
+
+# Ignore screenshots (optional - comment out if you want to commit screenshots)
+# screenshots/
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Maven
+.mvn/

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="DemoQA TextBox Test Suite" verbose="1">
+    <test name="TextBox Form Tests">
+        <classes>
+            <class name="com.demoqa.tests.TextBoxTest"/>
+        </classes>
+    </test>
+</suite>
